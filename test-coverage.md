@@ -1,8 +1,12 @@
-### Android studio configuration
-![](https://github.com/mv740/390-E-Wok/blob/develop/Wiki/Images/androidcoverage1.PNG)
-![](https://github.com/mv740/390-E-Wok/blob/develop/Wiki/Images/androidcoverage2.PNG)
+### Build.gradle
 
+add this code to your buildType
 
+```
+debug {
+         testCoverageEnabled = true
+        }
+```
 
 ### terminal command-line
 
@@ -12,4 +16,7 @@
 
 * index.html file with visual coverage report is generated in /build/outputs/reports/coverage/debug/ directory
 
-[more information](http://blog.wittchen.biz.pl/test-coverage-report-for-android-application/)
+### Errors
+
+* Code coverage cannot be created if you have failling tests!
+* [more information](http://blog.wittchen.biz.pl/test-coverage-report-for-android-application/)
